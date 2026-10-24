@@ -24,8 +24,10 @@
     #  - virt-what
 
     # Eye of Gnome, a slideshow image viewer.
-    # - Installed by default on Debian 12.
-    - eog
+    # ISOFF: 'loupe' is the new 'eog', Sept. 2023, GNOME 45 (Deb 13/v48).
+    # - CRUMB: loupe (modern GNOME), eog (classic GS), gwenview (KDE) Plasma, display (X).
+    #
+    # - eog
 
     # [meld is the] Awesomest graphical diff.
     # REFER/2025-01-16: Because of circa 2020-02-04 issue with
