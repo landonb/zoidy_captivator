@@ -152,3 +152,19 @@
     method: user
 
 # ***
+
+# Install XnView MP, e.g.,
+#   flatpak install flathub com.xnview.XnViewMP
+# SAVVY: Run it:
+#   # ALTLY: Open via GNOME Shell Activities
+#   flatpak run com.xnview.XnViewMP
+# REFER:
+#   https://www.xnview.com/en/xnview/
+#   https://flathub.org/en/apps/com.xnview.XnViewMP
+- name: Install XnView MP Flatpak
+  community.general.flatpak:
+    name: com.xnview.XnViewMP
+    state: present
+    method: user
+
+# ***
