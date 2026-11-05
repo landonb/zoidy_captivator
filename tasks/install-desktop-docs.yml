@@ -9,10 +9,6 @@
     # Excellent diagramming.
     - dia
 
-    # Pencil Project, a prototyping tool, has dia-ish diagram drawing.
-    #  http://pencil.evolus.vn
-    # See custom installer for pencil, elsewhere.
-
     # PDF/Document readers.
     # [lb]: - Back in the early 10's `acroread` was still the PDF champ.
     #       - In 2015, I tried `okular` to open a PDF, but it crashed.
