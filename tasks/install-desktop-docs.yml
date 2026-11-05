@@ -9,6 +9,9 @@
     # Excellent diagramming.
     - dia
 
+    # "Convert Microsoft OOXML files to plain text."
+    - docx2txt
+
     # PDF/Document readers.
     # [lb]: - Back in the early 10's `acroread` was still the PDF champ.
     #       - In 2015, I tried `okular` to open a PDF, but it crashed.
