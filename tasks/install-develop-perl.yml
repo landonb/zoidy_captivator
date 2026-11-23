@@ -9,6 +9,11 @@
     # 2019-10-28: For myrepos.
     - perl-doc
 
+    # Perl 'pretty-printing', e.g.:
+    #   use DDP;
+    #   p %dict;
+    - libdata-printer-perl
+
     # Perl debugger (perl -d) readline support (e.g., pressing up-arrow to
     # cycle through previously entered commands).
     - libterm-readline-gnu-perl
