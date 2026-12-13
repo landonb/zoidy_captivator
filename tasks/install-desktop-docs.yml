@@ -26,13 +26,13 @@
     # Build LaTeX .tex templates.
     - pandoc
 
-    # Linux Mint includes LibreOffice by default.
-    # - Otherwise you could install it yourself.
-    # - For Debian, author suggests installing from .deb
-    #   archive download — I had issues on Debian 13 with
-    #   the one published via APT.
+    # Install LibreOffice from source, unless you're on a rolling distro,
+    # otherwise it'll likely be noticeably stale (also author has issues
+    # with the Debian 13 .deb from the APT store).
+    # - CXREF: See the DepoXy OMR 'install' task:
+    #     depoxy/home/.kit/odd/_mrconfig
     #
-    #   - libreoffice
+    #  - libreoffice
 
     # ISOFF/2025-11-11: I haven't used wkhtmltopdf in recent memory, and
     # it has not been released to APT in a few cycles (not since Debian 11,
